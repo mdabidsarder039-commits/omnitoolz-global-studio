@@ -1,0 +1,36 @@
+# OmniToolz Global Studio
+
+> 100% Private, Instant Browser-Based AI, File, PDF & Productivity Suite.
+> Canonical URL: https://omnitoolz-global-studio.ai.studio/
+> Sole Founder, Owner & Creator: Md Abid Sarder (mdabidsarder@gmail.com)
+
+## Privacy-First Architecture
+OmniToolz Global Studio runs 100% client-side in modern web browsers using HTML5 Canvas, a pure TypeScript PDF 1.4 binary generator, WebAssembly OCR (Tesseract.js), native Web Speech API dictation, and Web Crypto API (`crypto.getRandomValues`). Confidential invoices, IDs, photos, signatures, and voice notes never leave the user's device and require zero sign-up.
+
+## Key Capabilities & 18 Tools
+
+### Image Studio & AI Visual Tools
+- [Smart Image Compressor](https://omnitoolz-global-studio.ai.studio/?tool=image-compressor): Local JPG, PNG, and WebP compression with quality slider (10%-100%), optional max-width scaling, and Before/After byte savings.
+- [Universal Image Converter](https://omnitoolz-global-studio.ai.studio/?tool=image-converter): Lossless and lossy conversion across PNG, JPEG, and WebP with matte background control.
+- [Image Resizer & Presets](https://omnitoolz-global-studio.ai.studio/?tool=image-resizer): Exact pixel resizing plus Instagram, YouTube, LinkedIn, X, and 2x2 Passport Photo presets.
+- [Photo Filter & Watermark Studio](https://omnitoolz-global-studio.ai.studio/?tool=photo-watermark): Curated filters, exposure tuning, and single or tiled text watermarks.
+- [Image to Text Extractor (OCR Scanner)](https://omnitoolz-global-studio.ai.studio/?tool=ocr-scanner): Multi-language browser OCR scanner (English, Bengali, Hindi, Spanish, Arabic, French, German, Chinese) with contrast pre-processing, progress bar, copy, and TXT download.
+- [Smart Image Color Palette & HEX Extractor](https://omnitoolz-global-studio.ai.studio/?tool=color-palette): Extracts top 6 dominant colors via HTML5 Canvas clustering with copyable HEX, RGB, CSS variables, interactive pixel eyedropper, and PNG swatch export.
+
+### PDF & Business Document Studio
+- [Images to PDF Creator](https://omnitoolz-global-studio.ai.studio/?tool=images-to-pdf): Reorder multiple images and export a real multi-page A4/Letter PDF directly in browser memory.
+- [Digital E-Signature Maker](https://omnitoolz-global-studio.ai.studio/?tool=signature-maker): Smooth Bezier mouse/touch drawing pad with Black, Royal Blue, and Red ink, thickness slider, undo/clear, and auto-cropped Transparent PNG export.
+- [Pro Invoice & Receipt Generator](https://omnitoolz-global-studio.ai.studio/?tool=invoice-generator): Split-screen live invoice builder with logo upload, automatic tax/discount math, USD/BDT/EUR/GBP support, and PDF export.
+- [Quick Resume / CV Builder](https://omnitoolz-global-studio.ai.studio/?tool=resume-builder): ATS-friendly executive resume editor with live paper preview and vector PDF export.
+
+### Creator, Voice, QR & Text Studio
+- [Custom QR Code Studio](https://omnitoolz-global-studio.ai.studio/?tool=qr-studio): Offline ISO-standard QR generator for URLs, Wi-Fi auto-join, WhatsApp chat links, and plain text in high-res PNG and SVG.
+- [Live Voice-to-Text Notepad](https://omnitoolz-global-studio.ai.studio/?tool=voice-notepad): Real-time Web Speech API dictation supporting English, Bengali, Hindi, Spanish, and Arabic with word/character counts, quick punctuation, copy, and TXT export.
+- [YouTube & Social Media SEO Kit](https://omnitoolz-global-studio.ai.studio/?tool=social-seo-kit): Title CTR character checker, smart hashtag generator, and Light/Dark thumbnail feed previewer.
+- [Strong Password & PIN Generator](https://omnitoolz-global-studio.ai.studio/?tool=password-generator): Hardware-backed Web Crypto password, passphrase, and PIN generator with entropy bits meter.
+- [Smart Word, Character & Case Converter](https://omnitoolz-global-studio.ai.studio/?tool=text-converter): Live reading/speaking time stats, UPPERCASE/Title Case/camelCase/snake_case/kebab-case transforms, duplicate remover, and A-Z sorter.
+
+### Smart Calculators
+- [Age & Exact Date Difference Calculator](https://omnitoolz-global-studio.ai.studio/?tool=age-calculator): Exact chronological age, birthday countdowns, and leap-year-accurate date spans.
+- [BMI & Health Metrics Calculator](https://omnitoolz-global-studio.ai.studio/?tool=bmi-calculator): Metric & Imperial BMI, WHO classification, BMR, and Mifflin-St Jeor daily calorie needs.
+- [Percentage, Profit Margin & Discount Calculator](https://omnitoolz-global-studio.ai.studio/?tool=finance-calculator): Retail discounts, gross profit margin, markup percentage, and percentage change.

@@ -1,0 +1,6 @@
+{
+  "name": "OmniToolz Global Studio",
+  "description": "100% Private, Instant Browser-Based File, PDF & Productivity Utility Suite. Founded, Owned & Created by Md Abid Sarder.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
