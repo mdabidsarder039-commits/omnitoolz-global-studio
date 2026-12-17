@@ -24,7 +24,7 @@ export const StudioModals: React.FC<StudioModalsProps> = ({ activeModal, onClose
   if (!activeModal) return null;
 
   const copyFounderEmail = async () => {
-    await navigator.clipboard.writeText('mdabidsarder@gmail.com');
+    await navigator.clipboard.writeText('mdabidsarder039@gmail.com');
     setCopiedEmail(true);
     setTimeout(() => setCopiedEmail(false), 1800);
   };
@@ -124,7 +124,7 @@ export const StudioModals: React.FC<StudioModalsProps> = ({ activeModal, onClose
 
             <div className="flex flex-wrap items-center gap-3 border-t border-slate-100 dark:border-slate-800 pt-4">
               <a
-                href="mailto:mdabidsarder@gmail.com?subject=OmniToolz%20Pro%20Membership%20Inquiry"
+                href="mailto:mdabidsarder039@gmail.com?subject=OmniToolz%20Pro%20Membership%20Inquiry"
                 className="inline-flex flex-1 items-center justify-center gap-2 rounded-lg bg-indigo-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-indigo-700"
               >
                 <Mail className="h-4 w-4" />
@@ -136,7 +136,7 @@ export const StudioModals: React.FC<StudioModalsProps> = ({ activeModal, onClose
                 className="inline-flex items-center gap-2 rounded-lg border border-slate-200 dark:border-slate-700 px-4 py-2.5 text-xs font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800"
               >
                 {copiedEmail ? <Check className="h-4 w-4 text-emerald-500" /> : <Copy className="h-4 w-4" />}
-                {copiedEmail ? 'Copied Email' : 'mdabidsarder@gmail.com'}
+                {copiedEmail ? 'Copied Email' : 'mdabidsarder039@gmail.com'}
               </button>
             </div>
           </div>
@@ -185,7 +185,7 @@ export const StudioModals: React.FC<StudioModalsProps> = ({ activeModal, onClose
                   <Mail className="h-4 w-4" />
                   Official Business & Support
                 </div>
-                <p className="mt-1 font-mono text-xs font-semibold">mdabidsarder@gmail.com</p>
+                <p className="mt-1 font-mono text-xs font-semibold">mdabidsarder039@gmail.com</p>
                 <button
                   type="button"
                   onClick={copyFounderEmail}
@@ -221,8 +221,8 @@ export const StudioModals: React.FC<StudioModalsProps> = ({ activeModal, onClose
                 placements, standard third-party ad cookies may apply in accordance with Google&apos;s
                 privacy terms. For privacy questions, contact founder{' '}
                 <strong>Md Abid Sarder</strong> at{' '}
-                <a href="mailto:mdabidsarder@gmail.com" className="text-indigo-600 underline">
-                  mdabidsarder@gmail.com
+                <a href="mailto:mdabidsarder039@gmail.com" className="text-indigo-600 underline">
+                  mdabidsarder039@gmail.com
                 </a>
                 .
               </p>
@@ -266,7 +266,7 @@ export const StudioModals: React.FC<StudioModalsProps> = ({ activeModal, onClose
               <div className="text-xs text-slate-500">Official Founder Email</div>
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <span className="font-mono text-base font-bold text-indigo-600 dark:text-indigo-400">
-                  mdabidsarder@gmail.com
+                  mdabidsarder039@gmail.com
                 </span>
                 <div className="flex gap-2">
                   <button
@@ -278,7 +278,7 @@ export const StudioModals: React.FC<StudioModalsProps> = ({ activeModal, onClose
                     {copiedEmail ? 'Copied' : 'Copy'}
                   </button>
                   <a
-                    href="mailto:mdabidsarder@gmail.com?subject=OmniToolz%20Global%20Studio%20Support"
+                    href="mailto:mdabidsarder039@gmail.com?subject=OmniToolz%20Global%20Studio%20Support"
                     className="inline-flex items-center gap-1.5 rounded-lg bg-indigo-600 px-4 py-1.5 text-xs font-semibold text-white hover:bg-indigo-700"
                   >
                     <Mail className="h-3.5 w-3.5" />
