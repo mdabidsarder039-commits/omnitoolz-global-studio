@@ -49,10 +49,10 @@ export const Footer: React.FC<FooterProps> = ({
           <p className="text-sm text-slate-600 dark:text-slate-400">
             Founded, Owned &amp; Created by <strong>Md Abid Sarder</strong> | Contact:{' '}
             <a
-              href="mailto:mdabidsarder@gmail.com"
+              href="mailto:mdabidsarder039@gmail.com"
               className="inline-flex min-h-[48px] items-center font-medium text-indigo-600 hover:underline dark:text-indigo-400"
             >
-              mdabidsarder@gmail.com
+              mdabidsarder039@gmail.com
             </a>
           </p>
         </div>
