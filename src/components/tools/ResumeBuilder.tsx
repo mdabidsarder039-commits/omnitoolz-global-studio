@@ -33,7 +33,7 @@ interface ResumeState {
 const DEFAULT_RESUME: ResumeState = {
   fullName: 'Tariqul Hasan',
   title: 'Senior Full-Stack Product Engineer',
-  email: 'tariqul.hasan@example.com',
+  email: 'mdabidsarder039@gmail.com',
   phone: '+880 1700-000000',
   location: 'Dhaka, Bangladesh (Remote)',
   website: 'github.com/tariqul-dev',

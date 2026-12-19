@@ -39,12 +39,12 @@ interface InvoiceData {
 
 const DEFAULT_INVOICE: InvoiceData = {
   companyName: 'OmniToolz Digital Solutions',
-  companyEmail: 'billing@omnitoolz.studio',
+  companyEmail: 'mdabidsarder039@gmail.com',
   companyAddress: 'Dhaka, Bangladesh · Global Remote Studio',
   companyLogo: '',
   clientName: 'Alex Morgan',
   clientCompany: 'Northstar Commerce Ltd.',
-  clientEmail: 'accounts@northstar.example',
+  clientEmail: 'mdabidsarder039@gmail.com',
   clientAddress: '240 Market Street, Suite 400, San Francisco, CA',
   invoiceNumber: 'INV-2026-0142',
   issueDate: new Date().toISOString().slice(0, 10),
